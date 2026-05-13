@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.SantePriceIndex" parent="android:style/Theme.Material.Light.NoActionBar" />
+</resources>
